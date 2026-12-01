@@ -18,11 +18,11 @@ export default async function Navbar({
   });
   return (
     <nav
-      className={`${variant === "m0" ? "bg-concrete" : "bg-accent-light border-accent-dark border-b-2"} z-10 flex w-full flex-wrap items-center justify-between font-mono`}
+      className={`${variant === "m0" ? "bg-concrete" : "border-b-2 border-accent-dark bg-accent-light"} z-10 flex w-full flex-wrap items-center justify-between font-mono`}
     >
       <Link
         href="/"
-        className={`${variant === "m0" ? "text-xl md:pl-8" : "bg-accent-dark text-lg"} text-cream min-w-[300px] flex-1 p-4 text-center font-bold sm:text-left`}
+        className={`${variant === "m0" ? "text-xl md:pl-8" : "bg-accent-dark text-lg"} min-w-[300px] flex-1 p-4 text-center font-bold text-cream sm:text-left`}
       >
         {t("navbar-title")}
       </Link>

@@ -9,7 +9,7 @@ export default async function Footer() {
   if (sponsors.totalDocs === 0) return null;
   const t = await getTranslations();
   return (
-    <footer className="bg-cream-dark text-ink relative flex flex-col items-center justify-center py-12">
+    <footer className="relative flex flex-col items-center justify-center bg-cream-dark py-12 text-ink">
       <p className="text-center font-mono text-lg font-bold">
         {t("sponsors-title")}
       </p>

@@ -15,7 +15,7 @@ export default function Header({
 }) {
   return (
     <div
-      className={`${className ?? ""} bg-vine text-ink relative flex items-end justify-center`}
+      className={`${className ?? ""} relative flex items-end justify-center bg-vine text-ink`}
     >
       <h1
         className={`${sizeClasses[size ?? "large"]} m-8 max-w-full text-center font-mono font-bold wrap-break-word hyphens-auto`}

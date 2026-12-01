@@ -312,7 +312,7 @@ const EditFormInternal = ({
             ))}
 
             {closed ? (
-              <p className="text-error font-mono text-lg">
+              <p className="font-mono text-lg text-error">
                 {t_e("SignupsClosed")}
               </p>
             ) : !canEdit ? null : (
@@ -330,7 +330,7 @@ const EditFormInternal = ({
               </p>
             )}
             {generalError && (
-              <p className="text-error font-mono text-lg">
+              <p className="font-mono text-lg text-error">
                 {generalError.code
                   ? t_e(generalError.code)
                   : generalError.message}
