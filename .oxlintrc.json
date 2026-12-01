@@ -124,8 +124,11 @@
     "typescript/prefer-as-const": "error",
     "typescript/prefer-namespace-keyword": "error",
     "typescript/triple-slash-reference": "error",
-    // Type-aware replacement for react/no-deprecated, which oxlint does not
-    // implement
+    // Partial stand-in for react/no-deprecated (error), which oxlint does not
+    // implement. It reports uses of any @deprecated API, including React's
+    // deprecated functions and types, but not declarations of deprecated
+    // class lifecycle methods such as componentWillMount. A warning, since it
+    // also covers deprecations in every other dependency.
     "typescript/no-deprecated": "warn",
 
     // === eslint-config-next: react, import, jsx-a11y ===
@@ -162,11 +165,7 @@
     "react/refs": "error",
     "react/set-state-in-effect": "error",
     "react/error-boundaries": "error",
-    // Warn only: oxlint reports `new Date()` during render in
-    // signup/EditForm.tsx, which eslint-plugin-react-hooks did not. Fixing it
-    // changes when the signup form counts as closed, so it is left for a
-    // separate change.
-    "react/purity": "warn",
+    "react/purity": "error",
     "react/set-state-in-render": "error",
     "react/unsupported-syntax": "warn",
 
@@ -194,6 +193,15 @@
     "nextjs/no-script-component-in-head": "error"
   },
   "overrides": [
+    {
+      // oxlint reports `new Date()` during render in the signups-closed check,
+      // which eslint-plugin-react-hooks did not. Fixing it needs a decision on
+      // when the form counts as closed, so it is left for a separate change.
+      "files": ["src/app/components/signup/EditForm.tsx"],
+      "rules": {
+        "react/purity": "warn"
+      }
+    },
     {
       // typescript-eslint's eslint-recommended override: TypeScript already
       // reports these, and adds the ES2015+ style rules.
