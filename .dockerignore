@@ -28,4 +28,7 @@ media/
 
 .dockerignore
 docker-compose*
+# Not used by the build, and each checkout writes different .git metadata,
+# which would invalidate the cached COPY . . layer and every layer after it
+.git
 Dockerfile
