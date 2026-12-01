@@ -15,11 +15,11 @@ interface CountDownProps {
   locale?: string;
 }
 
-const CountDown = ({ date, locale }: CountDownProps) => {
-  const Countdown = dynamic(() => import("react-countdown"), {
-    ssr: false,
-  });
+const Countdown = dynamic(() => import("react-countdown"), {
+  ssr: false,
+});
 
+const CountDown = ({ date, locale }: CountDownProps) => {
   const localisedText =
     locale?.toLowerCase() === "fi"
       ? {

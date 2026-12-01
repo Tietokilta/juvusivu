@@ -19,7 +19,7 @@ import { questionHasPrices } from "@tietokilta/ilmomasiina-client/dist/utils/pay
 import { Button } from "@components/basic/Button";
 import Form from "next/form";
 import { useRouter } from "next/navigation";
-import { FormEvent, startTransition, useActionState, useState } from "react";
+import { startTransition, SubmitEvent, useActionState, useState } from "react";
 import { FieldErrorText } from "@components/signup/FieldErrorText";
 import { QuestionInput } from "@components/signup/QuestionInput";
 import { QuotaPositionText } from "@components/signup/QuotaPositionText";
@@ -189,7 +189,7 @@ const EditFormInternal = ({
   const errors = state?.fieldErrors;
   const generalError = state?.generalError;
 
-  const handleSubmit = (event: FormEvent) => {
+  const handleSubmit = (event: SubmitEvent) => {
     if (!(event.target instanceof HTMLFormElement))
       throw new Error("Form submission event target is not a form element");
 
