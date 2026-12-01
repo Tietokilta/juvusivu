@@ -61,10 +61,11 @@ jobs:
           path: ${{ steps.pnpm-store.outputs.path }}
           key: ${{ steps.pnpm-cache.outputs.cache-primary-key }}
 
+      # oxlint (type-aware) and tsc --noEmit
       - name: Run linter
         run: pnpm lint
 
-      - name: Run prettier
+      - name: Check formatting
         run: pnpm format:check
 
       - name: Check migrations
