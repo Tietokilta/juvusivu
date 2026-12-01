@@ -20,7 +20,7 @@
     "@payloadcms/db-postgres": "3.74.0",
     "@payloadcms/next": "3.74.0",
     "@payloadcms/richtext-lexical": "3.74.0",
-    "@payloadcms/storage-azure": "3.74.0",
+    "@payloadcms/storage-azure": "3.78.0",
     "@payloadcms/ui": "3.74.0",
     "@tailwindcss/line-clamp": "^0.4.4",
     "@tietokilta/ilmomasiina-client": "3.0.0-alpha.7",
