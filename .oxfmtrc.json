@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "quoteProps": "consistent",
+  "printWidth": 80,
+  "sortPackageJson": {},
+  "sortTailwindcss": {
+    "stylesheet": "./src/app/[locale]/globals.css"
+  },
+  "ignorePatterns": [
+    "pnpm-lock.yaml",
+    "payload-types.ts",
+    "src/app/(payload)/admin/*",
+    "src/app/(payload)/api/*",
+    "src/migrations/*"
+  ]
+}

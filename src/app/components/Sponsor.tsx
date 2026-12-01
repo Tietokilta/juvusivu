@@ -19,7 +19,7 @@ export default function Sponsor({ sponsor }: { sponsor: SponsorType }) {
           className="m-2 max-h-32 max-w-36 object-contain"
         />
       ) : (
-        <div className="text-accent-dark bg-cream-light flex h-16 w-32 items-center justify-center rounded shadow">
+        <div className="flex h-16 w-32 items-center justify-center rounded bg-cream-light text-accent-dark shadow">
           {sponsor.name}
         </div>
       )}

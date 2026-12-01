@@ -101,7 +101,7 @@ async function SignUpTable({
   const isGeneratedQuota = isOpenQuota || isQueueQuota;
 
   return (
-    <div className="shadow-solid border-accent-dark block w-full overflow-x-auto border-2">
+    <div className="shadow-solid block w-full overflow-x-auto border-2 border-accent-dark">
       <table className="w-full table-auto border-separate border-spacing-0">
         <thead>
           <tr className="bg-row-even">

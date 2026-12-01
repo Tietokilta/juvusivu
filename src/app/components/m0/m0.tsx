@@ -60,14 +60,14 @@ DRIVE MUISTI: WILL BE LOST! \n\
 Proceed with Format (Y/N)? y";
   return (
     <>
-      <div className="bg-vine text-ink relative flex flex-col items-center justify-center gap-8 px-4 pt-2 pb-20 md:h-[95dvh] md:max-h-[900px] md:min-h-[650px]">
+      <div className="relative flex flex-col items-center justify-center gap-8 bg-vine px-4 pt-2 pb-20 text-ink md:h-[95dvh] md:max-h-[900px] md:min-h-[650px]">
         <p className="self-start pl-2 font-mono text-sm whitespace-pre-line">
           {text}
         </p>
         <h1 className="flex flex-1 items-center text-center font-mono text-[clamp(2rem,8vw,5rem)] font-bold">
           Muistinnollaus 101001
         </h1>
-        <div className="bg-cream-light border-ink mx-auto max-w-125 border-2 border-dashed font-mono">
+        <div className="mx-auto max-w-125 border-2 border-dashed border-ink bg-cream-light font-mono">
           <CountDown
             date={config.eventDate ?? MAIN_EVENT_DATE}
             locale={locale}

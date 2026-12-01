@@ -15,7 +15,7 @@ export const EventDescription = async ({
   return (
     <Window title={t("description")}>
       {event.description ? (
-        <div className="prose text-accent-dark max-w-none">
+        <div className="prose max-w-none text-accent-dark">
           <Markdown remarkPlugins={[[remarkI18n, { locale }], remarkGfm]}>
             {event.description}
           </Markdown>

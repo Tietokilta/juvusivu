@@ -12,7 +12,7 @@ export const BouncyLogo = () => {
   return (
     <div className="h-48">
       <DvdScreensaver speed={1}>
-        <span className="text-leaf-dark inline-block text-center font-mono leading-tight font-bold">
+        <span className="inline-block text-center font-mono leading-tight font-bold text-leaf-dark">
           Muistinnollaus
           <br />
           101001

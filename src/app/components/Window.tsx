@@ -58,7 +58,7 @@ export const Window: React.FC<{
               <MaximizeIcon size={12} />
             </div>
             <div
-              className="border-ink bg-brick-dark hover:bg-error select-pointer flex h-5 w-5 items-center justify-center border-2"
+              className="select-pointer flex h-5 w-5 items-center justify-center border-2 border-ink bg-brick-dark hover:bg-error"
               onClick={() => {
                 setShowWindow(false);
               }}
@@ -68,8 +68,8 @@ export const Window: React.FC<{
           </div>
         </div>
         {windowPath && (
-          <div className="border-accent-dark bg-cream-light mb-2 truncate border-2 p-1">
-            <h2 className="text-accent-dark mx-2 font-mono text-lg">
+          <div className="mb-2 truncate border-2 border-accent-dark bg-cream-light p-1">
+            <h2 className="mx-2 font-mono text-lg text-accent-dark">
               {windowPath}
             </h2>
           </div>
@@ -78,7 +78,7 @@ export const Window: React.FC<{
         <div className={`${bg} flex flex-col justify-between`}>
           {!minimised && (
             <div
-              className={`border-accent-dark bg-cream-light border-2 ${hidePadding ? "" : "p-4"} break-words hyphens-auto`}
+              className={`border-2 border-accent-dark bg-cream-light ${hidePadding ? "" : "p-4"} break-words hyphens-auto`}
             >
               {children}
             </div>
