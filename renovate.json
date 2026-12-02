@@ -4,7 +4,7 @@
   "timezone": "Europe/Helsinki",
   "packageRules": [
     {
-      "description": "release.yml publishes the image and deploys to Azure, which pull request checks never run, so group action updates for review",
+      "description": "PR checks never run the release jobs, so group action updates for review",
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
     }
