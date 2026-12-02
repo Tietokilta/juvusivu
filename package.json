@@ -23,7 +23,7 @@
     "@payloadcms/storage-azure": "3.74.0",
     "@payloadcms/ui": "3.74.0",
     "@tailwindcss/line-clamp": "^0.4.4",
-    "@tietokilta/ilmomasiina-client": "3.0.0-alpha.7",
+    "@tietokilta/ilmomasiina-client": "3.0.0-alpha.14",
     "@tietokilta/ilmomasiina-models": "3.0.0-alpha.7",
     "graphql": "^16.12.0",
     "lucide-react": "^0.541.0",
