@@ -31,8 +31,8 @@ importers:
         specifier: ^0.4.4
         version: 0.4.4(tailwindcss@4.1.18)
       '@tietokilta/ilmomasiina-client':
-        specifier: 3.0.0-alpha.7
-        version: 3.0.0-alpha.7(react@19.2.4)
+        specifier: 3.0.0-alpha.14
+        version: 3.0.0-alpha.14(react@19.2.4)
       '@tietokilta/ilmomasiina-models':
         specifier: 3.0.0-alpha.7
         version: 3.0.0-alpha.7
@@ -310,11 +310,11 @@ packages:
 
   '@esbuild-kit/core-utils@3.3.2':
     resolution: {integrity: sha512-sPRAnw9CdSsRmEtnsl2WXWdyquogVpB3yZ3dgwJfe8zrOzTsV7cJvmwrKVa+0ma5BoiGJ+BoqkMvawbayKUsqQ==}
-    deprecated: 'Merged into tsx: https://tsx.is'
+    deprecated: 'Merged into tsx: https://tsx.hirok.io'
 
   '@esbuild-kit/esm-loader@2.6.5':
     resolution: {integrity: sha512-FxEMIkJKnodyA1OaCUoEvbYRkoZlLZ4d/eXFu9Fh8CbBBgP5EmZxrfTRyN0qpXZ4vOvqnE5YdRdcrmUUXuU+dA==}
-    deprecated: 'Merged into tsx: https://tsx.is'
+    deprecated: 'Merged into tsx: https://tsx.hirok.io'
 
   '@esbuild/aix-ppc64@0.25.12':
     resolution: {integrity: sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==}
@@ -1694,13 +1694,16 @@ packages:
     peerDependencies:
       tailwindcss: '>=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1'
 
-  '@tietokilta/ilmomasiina-client@3.0.0-alpha.7':
-    resolution: {integrity: sha512-1N1eGzHtQuwxEJmpdmBkRrIhVvudAW/FAUvwuaR71YoqMg1WNDdd8URgOJ8S/NNhwRBK7v8ABXjw/+x5KPlCsw==}
+  '@tietokilta/ilmomasiina-client@3.0.0-alpha.14':
+    resolution: {integrity: sha512-UaKZDx3lrK6dEf22YI4H6CTyX9J72AH4xxBB9zUWCvqjiEWeJEvYZyFKDWXZjMn5LW0tNNEG5Lanl4EWgJDSvw==}
     peerDependencies:
       react: ^17 || ^18 || ^19
     peerDependenciesMeta:
       react:
         optional: true
+
+  '@tietokilta/ilmomasiina-models@3.0.0-alpha.14':
+    resolution: {integrity: sha512-/A0CbgLZ4tXIFa80PfPpi7ATOO5bJipVjr9LG8MjWOlWzlC/6eSSv4NF/Tx9VvGNu9WYWvEmSk+I3w+ipSiH8g==}
 
   '@tietokilta/ilmomasiina-models@3.0.0-alpha.7':
     resolution: {integrity: sha512-Nl184qipJNVNYk0w6wkQO2y8OO3OSXhmE12wWX9NI886YJT6G2wS5BX5Z8iZ+7jQRWIddrnb+OiRcgeocvZLFQ==}
@@ -1775,6 +1778,7 @@ packages:
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   acorn@8.12.1:
     resolution: {integrity: sha512-tcpGyI9zbizT9JbV6oYE477V6mTlXvvi0T0G3SNIYE2apm/G5huBa1+K89VGeovbg+jycCrfhl3ADxErOuO6Jg==}
@@ -2249,6 +2253,7 @@ packages:
   image-size@2.0.2:
     resolution: {integrity: sha512-IRqXKlaXwgSMAMtpNzZa1ZAe8m+Sa1770Dhk8VkSsP9LS+iHD62Zd8FQKs8fbPiagBE7BzoFX23cxFnwshpV6w==}
     engines: {node: '>=16.x'}
+    deprecated: Use latest 2.x please
     hasBin: true
 
   immutable@4.3.7:
@@ -2446,8 +2451,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  lodash-es@4.17.22:
-    resolution: {integrity: sha512-XEawp1t0gxSi9x01glktRZ5HDy0HXqrM0x5pXQM98EaI0NxO6jVM7omDOxsuEo5UIASAnm2bRp1Jt/e0a2XU8Q==}
+  lodash-es@4.18.1:
+    resolution: {integrity: sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==}
 
   lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
@@ -3214,6 +3219,9 @@ packages:
   typebox@1.0.75:
     resolution: {integrity: sha512-5u1pkRdAfQiIprkuS59RrrV+5ydXQh2OzR7Lqb/bhgS8sBZznMVcNYZMrZdsmL7xEV+Qhu7wiAKLr9gE1INBPQ==}
 
+  typebox@1.4.7:
+    resolution: {integrity: sha512-KonYdBj3gOgG/rH96TlUs/f+eaEDqiKRW7KU4/LE/tEjEnRCcfpYLofBfHfNMBAiBosmY55e4YeCPuE+NXmJtg==}
+
   typescript@5.9.3:
     resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
@@ -3279,10 +3287,12 @@ packages:
 
   uuid@10.0.0:
     resolution: {integrity: sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@9.0.0:
     resolution: {integrity: sha512-MXcSTerfPa4uqyzStbRoTgt5XIe3x5+42+q1sDuy3R5MDk66URdLMOZe5aPX/SQd+kuYAh0FdP/pO28IkQyTeg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   vfile-message@4.0.3:
@@ -4798,12 +4808,16 @@ snapshots:
       postcss-selector-parser: 6.0.10
       tailwindcss: 4.1.18
 
-  '@tietokilta/ilmomasiina-client@3.0.0-alpha.7(react@19.2.4)':
+  '@tietokilta/ilmomasiina-client@3.0.0-alpha.14(react@19.2.4)':
     dependencies:
-      '@tietokilta/ilmomasiina-models': 3.0.0-alpha.7
-      lodash-es: 4.17.22
+      '@tietokilta/ilmomasiina-models': 3.0.0-alpha.14
+      lodash-es: 4.18.1
     optionalDependencies:
       react: 19.2.4
+
+  '@tietokilta/ilmomasiina-models@3.0.0-alpha.14':
+    dependencies:
+      typebox: 1.4.7
 
   '@tietokilta/ilmomasiina-models@3.0.0-alpha.7':
     dependencies:
@@ -5470,7 +5484,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  lodash-es@4.17.22: {}
+  lodash-es@4.18.1: {}
 
   lodash@4.17.21: {}
 
@@ -6577,6 +6591,8 @@ snapshots:
       fsevents: 2.3.3
 
   typebox@1.0.75: {}
+
+  typebox@1.4.7: {}
 
   typescript@5.9.3: {}
 
