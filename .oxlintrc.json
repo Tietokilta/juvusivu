@@ -1,9 +1,6 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  // Ported from the former ESLint config: @eslint/js recommended,
-  // eslint-config-next core-web-vitals and typescript, and the custom rules.
-  // Rules are listed explicitly instead of enabling categories so the coverage
-  // stays the same as before.
+  // Rules are listed explicitly, not by category, to match the former ESLint config.
   "plugins": ["typescript", "react", "import", "jsx-a11y", "nextjs"],
   "categories": {
     "correctness": "off"
@@ -90,7 +87,6 @@
     "valid-typeof": "error",
 
     // === Project rules ===
-    // Prevent unused imports
     "no-unused-vars": [
       "error",
       {
@@ -99,9 +95,7 @@
         "caughtErrorsIgnorePattern": "^_"
       }
     ],
-    // Prevent console.log in production
     "no-console": ["warn", { "allow": ["warn", "error"] }],
-    // Enforce strict equality
     "eqeqeq": ["error", "always"],
 
     // === typescript-eslint recommended (via eslint-config-next/typescript) ===
@@ -124,11 +118,8 @@
     "typescript/prefer-as-const": "error",
     "typescript/prefer-namespace-keyword": "error",
     "typescript/triple-slash-reference": "error",
-    // Partial stand-in for react/no-deprecated (error), which oxlint does not
-    // implement. It reports uses of any @deprecated API, including React's
-    // deprecated functions and types, but not declarations of deprecated
-    // class lifecycle methods such as componentWillMount. A warning, since it
-    // also covers deprecations in every other dependency.
+    // Stands in for react/no-deprecated, which oxlint lacks. A warning, since
+    // it also flags deprecations in other dependencies.
     "typescript/no-deprecated": "warn",
 
     // === eslint-config-next: react, import, jsx-a11y ===
@@ -194,17 +185,14 @@
   },
   "overrides": [
     {
-      // oxlint reports `new Date()` during render in the signups-closed check,
-      // which eslint-plugin-react-hooks did not. Fixing it needs a decision on
-      // when the form counts as closed, so it is left for a separate change.
+      // `new Date()` during render in the signups-closed check; not yet fixed.
       "files": ["src/app/components/signup/EditForm.tsx"],
       "rules": {
         "react/purity": "warn"
       }
     },
     {
-      // typescript-eslint's eslint-recommended override: TypeScript already
-      // reports these, and adds the ES2015+ style rules.
+      // TypeScript already reports these (typescript-eslint's eslint-recommended)
       "files": ["**/*.{ts,tsx,mts,cts}"],
       "rules": {
         "constructor-super": "off",

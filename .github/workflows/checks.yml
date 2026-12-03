@@ -1,15 +1,10 @@
 name: Checks
-# Lint, format and migration checks, then a build of the Docker image that
-# release.yml ships, on pull requests. release.yml also calls it, so everything
-# that ships from main has passed the same checks first.
 on:
   pull_request:
     branches: ["main"]
   workflow_call:
 
-# A newer push to a pull request cancels its older run. When release.yml calls
-# this workflow, the group is unique to the calling run, so nothing is
-# cancelled or held back by another release run.
+# Runs called from release.yml get a unique group, so they are never cancelled.
 concurrency:
   group: checks-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -17,10 +12,8 @@ concurrency:
 permissions:
   contents: read
 
-# Caches are restored everywhere but only saved by pushes to the default branch
-# (this workflow is called from release.yml there). Pull request cache entries
-# are not shared with other pull requests and would only evict the default
-# branch's.
+# Caches are saved only on main: pull request entries are not shared and would
+# only evict main's.
 jobs:
   build:
     # The job ID is the status check name; keep it.
@@ -28,10 +21,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      # Uses the pnpm version in package.json's packageManager field
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
-      # Uses the Node version in package.json's engines field
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: package.json
@@ -40,8 +31,6 @@ jobs:
         id: pnpm-store
         run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
 
-      # A lockfile change falls back to the newest store, so only the changed
-      # packages are downloaded.
       - name: Restore pnpm store
         id: pnpm-cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -61,7 +50,6 @@ jobs:
           path: ${{ steps.pnpm-store.outputs.path }}
           key: ${{ steps.pnpm-cache.outputs.cache-primary-key }}
 
-      # oxlint (type-aware) and tsc --noEmit
       - name: Run linter
         run: pnpm lint
 
@@ -81,10 +69,6 @@ jobs:
 
       - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 
-      # Builds the app (codegen and next build) the way release.yml ships it,
-      # so a change that breaks the Dockerfile fails here instead of on main.
-      # Nothing is pushed. On main, the layers go to the Actions cache, and
-      # release.yml's build of the same commit reuses them.
       - name: Build Docker image
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
