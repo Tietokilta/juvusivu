@@ -65,7 +65,7 @@ importers:
         version: 19.2.9(react@19.2.9)
       react-dvd-screensaver:
         specifier: ^0.1.1
-        version: 0.1.1(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
+        version: 0.1.2(react@19.2.9)
       react-markdown:
         specifier: ^10.1.0
         version: 10.1.0(@types/react@19.2.10)(react@19.2.9)
@@ -3347,11 +3347,10 @@ packages:
     peerDependencies:
       react: ^19.2.9
 
-  react-dvd-screensaver@0.1.1:
-    resolution: {integrity: sha512-spnmbhdQiV1wpCKN1L+zOiQA/X/h4DoxSSmSmm2aBwipT60bxUzSPUoWgi84qYpnxWaH6LlDTntR+Tn2jMwIbg==}
+  react-dvd-screensaver@0.1.2:
+    resolution: {integrity: sha512-G8vjn+V8VEnHSoc/ydGfuR7WiCZBxjFM2Uo5q8uJn34n9aBx3Wmbx2LSU+AvbDUw69Z8HqEtsckRHluSs654lg==}
     peerDependencies:
       react: ^16.3 || ^17.0 || ^18.0 || ^19.0
-      react-dom: ^16.3 || ^17.0 || ^18.0 || ^19.0
 
   react-error-boundary@4.1.2:
     resolution: {integrity: sha512-GQDxZ5Jd+Aq/qUxbCm1UtzmL/s++V7zKgE8yMktJiCQXCCFZnMZh9ng+6/Ne6PjNSXH0L9CjeOEREfRnq6Duag==}
@@ -7064,10 +7063,9 @@ snapshots:
       react: 19.2.9
       scheduler: 0.27.0
 
-  react-dvd-screensaver@0.1.1(react-dom@19.2.9(react@19.2.9))(react@19.2.9):
+  react-dvd-screensaver@0.1.2(react@19.2.9):
     dependencies:
       react: 19.2.9
-      react-dom: 19.2.9(react@19.2.9)
 
   react-error-boundary@4.1.2(react@19.2.9):
     dependencies:
