@@ -32,8 +32,8 @@ importers:
         specifier: ^0.4.4
         version: 0.4.4(tailwindcss@4.1.18)
       '@tietokilta/ilmomasiina-client':
-        specifier: 3.0.0-alpha.7
-        version: 3.0.0-alpha.7(react@19.2.9)
+        specifier: 3.0.0-alpha.14
+        version: 3.0.0-alpha.14(react@19.2.9)
       '@tietokilta/ilmomasiina-models':
         specifier: 3.0.0-alpha.7
         version: 3.0.0-alpha.7
@@ -1930,13 +1930,16 @@ packages:
     peerDependencies:
       tailwindcss: '>=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1'
 
-  '@tietokilta/ilmomasiina-client@3.0.0-alpha.7':
-    resolution: {integrity: sha512-1N1eGzHtQuwxEJmpdmBkRrIhVvudAW/FAUvwuaR71YoqMg1WNDdd8URgOJ8S/NNhwRBK7v8ABXjw/+x5KPlCsw==}
+  '@tietokilta/ilmomasiina-client@3.0.0-alpha.14':
+    resolution: {integrity: sha512-UaKZDx3lrK6dEf22YI4H6CTyX9J72AH4xxBB9zUWCvqjiEWeJEvYZyFKDWXZjMn5LW0tNNEG5Lanl4EWgJDSvw==}
     peerDependencies:
       react: ^17 || ^18 || ^19
     peerDependenciesMeta:
       react:
         optional: true
+
+  '@tietokilta/ilmomasiina-models@3.0.0-alpha.14':
+    resolution: {integrity: sha512-/A0CbgLZ4tXIFa80PfPpi7ATOO5bJipVjr9LG8MjWOlWzlC/6eSSv4NF/Tx9VvGNu9WYWvEmSk+I3w+ipSiH8g==}
 
   '@tietokilta/ilmomasiina-models@3.0.0-alpha.7':
     resolution: {integrity: sha512-Nl184qipJNVNYk0w6wkQO2y8OO3OSXhmE12wWX9NI886YJT6G2wS5BX5Z8iZ+7jQRWIddrnb+OiRcgeocvZLFQ==}
@@ -3472,6 +3475,9 @@ packages:
 
   typebox@1.0.75:
     resolution: {integrity: sha512-5u1pkRdAfQiIprkuS59RrrV+5ydXQh2OzR7Lqb/bhgS8sBZznMVcNYZMrZdsmL7xEV+Qhu7wiAKLr9gE1INBPQ==}
+
+  typebox@1.4.10:
+    resolution: {integrity: sha512-J4vXsQP+0BgbTD/VXngh2nNvCYDoOUmxX86q3f3CMXDns2O5P5HNezEspzwH3pBztHDy6rFQb6X6FqoXsZocqA==}
 
   typescript@5.9.3:
     resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
@@ -5262,12 +5268,16 @@ snapshots:
       postcss-selector-parser: 6.0.10
       tailwindcss: 4.1.18
 
-  '@tietokilta/ilmomasiina-client@3.0.0-alpha.7(react@19.2.9)':
+  '@tietokilta/ilmomasiina-client@3.0.0-alpha.14(react@19.2.9)':
     dependencies:
-      '@tietokilta/ilmomasiina-models': 3.0.0-alpha.7
+      '@tietokilta/ilmomasiina-models': 3.0.0-alpha.14
       lodash-es: 4.18.1
     optionalDependencies:
       react: 19.2.9
+
+  '@tietokilta/ilmomasiina-models@3.0.0-alpha.14':
+    dependencies:
+      typebox: 1.4.10
 
   '@tietokilta/ilmomasiina-models@3.0.0-alpha.7':
     dependencies:
@@ -7091,6 +7101,8 @@ snapshots:
       fsevents: 2.3.3
 
   typebox@1.0.75: {}
+
+  typebox@1.4.10: {}
 
   typescript@5.9.3: {}
 
